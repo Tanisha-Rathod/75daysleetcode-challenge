@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/0242-valid-anagram) |
 | [0491-non-decreasing-subsequences](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/0491-non-decreasing-subsequences) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
+| [3713-longest-balanced-substring-i](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/3713-longest-balanced-substring-i) |
 | [3719-longest-balanced-subarray-i](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/3719-longest-balanced-subarray-i) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2409-count-days-spent-together](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/2409-count-days-spent-together) |
+| [3713-longest-balanced-substring-i](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/3713-longest-balanced-substring-i) |
 ## Design
 |  |
 | ------- |
@@ -272,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3713-longest-balanced-substring-i](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/3713-longest-balanced-substring-i) |
 ## Backtracking
 |  |
 | ------- |
@@ -295,4 +298,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3719-longest-balanced-subarray-i](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/3719-longest-balanced-subarray-i) |
+## Counting
+|  |
+| ------- |
+| [3713-longest-balanced-substring-i](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/3713-longest-balanced-substring-i) |
 <!---LeetCode Topics End-->
