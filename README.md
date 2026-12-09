@@ -209,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/0002-add-two-numbers) |
 | [0069-sqrtx](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/0069-sqrtx) |
+| [0263-ugly-number](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/0263-ugly-number) |
 | [1360-number-of-days-between-two-dates](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/1360-number-of-days-between-two-dates) |
 | [2409-count-days-spent-together](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/2409-count-days-spent-together) |
 ## Simulation
