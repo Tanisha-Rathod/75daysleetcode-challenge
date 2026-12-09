@@ -10,20 +10,18 @@
  */
 class Solution {
     public ListNode mergeNodes(ListNode head) {
-        ListNode p1 = head.next;
-        ListNode p2 = p1;
-        while(p2!=null){
-            int sum = 0;
-            while(p2!=null && p2.val!=0){
-                sum+=p2.val;
-                p2 = p2.next;
+        ListNode hea = head.next;
+        if(hea==null)return hea;
+        ListNode temp = hea;
 
-            }
-            p1.val = sum;
-            p2 = p2.next;
-            p1.next = p2;
-            p1 = p1.next;
+        int sum = 0;
+        while(temp.val!=0){
+            sum+=temp.val;
+            temp = temp.next;
+
         }
-     return head.next;   
+        hea.val = sum;
+        hea.next = mergeNodes(temp);
+        return hea;
     }
 }
