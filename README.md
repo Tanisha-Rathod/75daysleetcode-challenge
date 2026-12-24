@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/0402-remove-k-digits) |
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/0232-implement-queue-using-stacks) |
 ## Binary Search
 |  |
 | ------- |
@@ -348,4 +350,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3713-longest-balanced-substring-i](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/3713-longest-balanced-substring-i) |
+## Queue
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
