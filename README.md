@@ -243,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1360-number-of-days-between-two-dates](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/1360-number-of-days-between-two-dates) |
 | [2409-count-days-spent-together](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/2409-count-days-spent-together) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/0844-backspace-string-compare) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/2181-merge-nodes-in-between-zeros) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -271,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3713-longest-balanced-substring-i](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/3713-longest-balanced-substring-i) |
+| [3894-traffic-signal-color](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/3894-traffic-signal-color) |
 ## Design
 |  |
 | ------- |
