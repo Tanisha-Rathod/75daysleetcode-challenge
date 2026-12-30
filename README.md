@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2090-k-radius-subarray-averages](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/2090-k-radius-subarray-averages) |
 | [2104-sum-of-subarray-ranges](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/2104-sum-of-subarray-ranges) |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/0242-valid-anagram) |
 | [0491-non-decreasing-subsequences](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/0491-non-decreasing-subsequences) |
 | [0496-next-greater-element-i](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/0496-next-greater-element-i) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/2262-total-appeal-of-a-string) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/3381-maximum-subarray-sum-with-length-divisible-by-k) |
@@ -267,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/2024-maximize-the-confusion-of-an-exam) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/2262-total-appeal-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/2409-count-days-spent-together) |
@@ -358,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3713-longest-balanced-substring-i](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/3713-longest-balanced-substring-i) |
 ## Queue
