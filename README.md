@@ -192,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/0844-backspace-string-compare) |
 | [0907-sum-of-subarray-minimums](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/0907-sum-of-subarray-minimums) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [1544-make-the-string-great](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/1544-make-the-string-great) |
 | [2104-sum-of-subarray-ranges](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/2104-sum-of-subarray-ranges) |
 | [2487-remove-nodes-from-linked-list](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/2487-remove-nodes-from-linked-list) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -273,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1360-number-of-days-between-two-dates](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/1360-number-of-days-between-two-dates) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1544-make-the-string-great](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/1544-make-the-string-great) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Tanisha-Rathod/75daysleetcode-challenge/tree/master/2053-kth-distinct-string-in-an-array) |
